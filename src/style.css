@@ -1,0 +1,179 @@
+/* --- style.css --- */
+
+/* This centers the header and main content on the page */
+body {
+    /* Reset */
+    margin: 0;
+    padding: 0;
+
+    /* Make the body fill the whole screen */
+    min-height: 100vh; 
+    
+    /* Body Flex Container */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center horizontally */
+    
+    /* This adds a bit of space between header and main */
+    gap: 2rem; 
+    
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: rgb(35, 34, 34);
+    /* Background color transition from before */
+    transition: background-color 0.5s ease;
+}
+
+body.hot {
+    background-color: #262626; /* Hot orange */
+}
+
+body.cold {
+    background-color: #111112; /* Cold blue */
+}
+
+body.moderate {
+    background-color: #363736; /* Moderate green */
+}
+
+/* This styles the header (logo + title) */
+.header {
+    display: flex;
+    align-items: center; /* Center vertically */
+    gap: 1rem; /* Space between logo and title */
+    color: rgb(255, 255, 255); /* Example color, good on dark BG */
+    padding: 1rem;
+}
+
+/* This stacks and centers the form and weather info */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center horizontally */
+    gap: 2rem; /* Space between form and weather info */
+}
+
+/* This styles the weather info card */
+.weather-info {
+    /* --- Your 5 Properties --- */
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    color: white;
+
+    /* --- Flex properties from before --- */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+
+    /* --- Optional "Glassmorphism" --- */
+    /* This is the backdrop-filter I mentioned. 
+       It blurs what's BEHIND the element. */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Let's also add styles for the text inside 
+  to match the modern look.
+*/
+.weather-info .location {
+    font-size: 1.75rem; /* Bigger */
+    font-weight: 500;
+}
+
+.weather-info .temperature {
+    font-size: 4rem; /* Much bigger */
+    font-weight: 200; /* Thinner */
+}
+
+.weather-info .description {
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* And let's make the icon bigger */
+.weather-icon img {
+    width: 100px;
+    height: 100px;
+}
+
+/* --- You'll also need to style your form, buttons, etc. --- */
+
+.invisible {
+    display: none !important;
+    
+}
+
+
+.header>img {
+    width: 50px;
+    height: 50px;
+}
+
+.error-message {
+    color: rgb(249, 246, 246);
+    background-color: rgba(236, 137, 137, 0.1);
+    font-weight: bold;
+}
+
+/* --- Form & Input Styling --- */
+
+.search-box {
+    display: flex; /* 1. Your flexbox idea */
+    /* width: 100%; */
+    max-width: 500px; /* So it doesn't get too wide */
+
+    /* Unifies the look */
+    border-radius: 25px; /* Rounded pill shape */
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#search-input {
+    flex-grow: 1; /* 2. The property to make it stretch */
+    
+    /* 3. Removing default styles */
+    border: none;
+    background: transparent;
+    appearance: none;
+    
+    /* Text styling */
+    font-size: 1.1rem;
+    color: white;
+    padding-left: 1rem; /* Add space for typing */
+}
+
+/* Style the placeholder text */
+#search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Remove ugly focus outline */
+#search-input:focus {
+    outline: none;
+}
+
+/* Style both buttons at once */
+.search-btn, .clear-button {
+    /* 3. Removing default styles */
+    border: none;
+    appearance: none;
+    
+    /* Styling */
+    background-color: rgba(255, 255, 255, 0.3);
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    margin-left: 0.25rem; /* Space between buttons */
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover effect */
+.search-btn:hover, .clear-button:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
