@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Today</title>
+    <link rel="stylesheet" href="609a232ab53e413e38d2.css">
+
+<script defer src="main.js"></script></head>
+
+<body>
+    <header class="header">
+        <img src="868048d4697065bcedf7.png" alt="Logo">
+        <h1>Weather Today</h1>
+    </header>
+
+    <main>
+        <form class="search-box" id="search-form">
+            <input type="text" id="search-input" placeholder="Search for a city..." required>
+            <div id="errorMessage" class="error-message invisible"></div>
+            <button id="clear-button" type="button" class="clear-button invisible">Clear</button>
+            <button type="submit" class="search-btn">Search</button>
+        </form>
+
+        <div class="weather-info invisible" id="weather-container">
+            <div class="location">City, Country</div>
+            <div class="weather-icon"></div>
+            <div class="date">Day Date Month Year</div>
+            <div class="temperature">0°C</div>
+            <div class="weather-condition">Condition</div>
+            <div class="description">Description</div>
+        </div>
+    </main>
+
+
+</body>
+
+</html>
